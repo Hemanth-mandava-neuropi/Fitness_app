@@ -6,7 +6,7 @@ Personal fitness tracking to train the smart way: pull my Garmin data every day,
 
 ## Goals
 
-- **Mountain climbs**: build the legs and endurance to climb with a pack (Harz first, then the Alps)
+- **Mountain climbs**: build the legs and endurance to climb with a pack 
 - **Improve VO2 max**: raise aerobic capacity with Zone 2 base and weekly intervals
 - **Recover well**: sleep 7.5 h+, keep HRV and resting heart rate on track
 
